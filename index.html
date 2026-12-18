@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Southern Crave | Gourmet To-Go Soul Food on Hard Scrabble Rd, Columbia SC</title>
+<meta name="description" content="Smoked oxtails, lamb chops, fried flounder, chicken and waffles and loaded spuds, cooked to order for pickup. 4221 Hard Scrabble Rd, Columbia SC. Call (803) 881-0085.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141414; --ink2:#3B3B3B; --muted:#77736C;
+  --teal:#3EC5BC; --teal-d:#1E9A92; --teal-l:#D7F3F0;
+  --cream:#FBF6EC; --cream2:#F3EAD9; --line:#E7DDCB; --gold:#E0A43A; --heart:#E2575A;
+  --r:18px; --sh:0 14px 34px -14px rgba(20,20,20,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,4.2vw,3.2rem);font-weight:800}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--teal-d)}
+.lead{color:var(--ink2);font-size:1.08rem;max-width:600px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.85em 1.45em;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-teal{background:var(--teal);color:var(--ink)}
+.btn-teal:hover{background:#5ad3cb}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#2a2a2a}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-white{border-color:#fff;color:#fff;background:transparent}
+.btn-white:hover{background:#fff;color:var(--ink)}
+section{padding:90px 0}
+[hidden]{display:none!important}
+.hide-sm{}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo .mark{width:46px;height:46px;border:2px solid currentColor;display:grid;place-items:center;flex:none}
+.logo .mark svg{width:26px;height:26px}
+.logo .wm{display:flex;flex-direction:column;line-height:1}
+.logo .wm b{font-weight:500;letter-spacing:.2em;font-size:1.05rem}
+.logo .wm small{font-size:.56rem;letter-spacing:.34em;margin-top:5px;color:var(--muted);font-weight:500}
+
+/* status */
+.status{background:var(--ink);color:#EAE6DF;font-size:.86rem}
+.status .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.status a{text-decoration:none}
+.badge{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#6EE7A8;box-shadow:0 0 0 3px rgba(110,231,168,.25)}
+.badge.closed .dot{background:#F28B82;box-shadow:0 0 0 3px rgba(242,139,130,.25)}
+.badge small{font-weight:400;opacity:.8}
+.status .meta{display:flex;gap:22px;opacity:.92}
+
+header{position:sticky;top:0;z-index:40;background:rgba(251,246,236,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;height:74px}
+nav.main{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:.96rem}
+nav.main a{text-decoration:none;color:var(--ink2)}
+nav.main a:hover{color:var(--teal-d)}
+header .btn{padding:.68em 1.2em}
+
+/* hero */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:620px;height:620px;border-radius:50%;background:var(--teal);opacity:.16}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:84px;padding-bottom:90px;position:relative}
+.hero .eyebrow{color:var(--teal)}
+.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);font-weight:800;margin:18px 0 20px}
+.hero h1 em{color:var(--teal);font-style:italic}
+.hero .lead{color:#D6D2CB;font-size:1.15rem}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.fact{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.42em 1em;font-size:.88rem;color:#E9E5DE}
+.fact b{color:#fff}
+.pick{background:var(--cream);color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);position:relative}
+.pick .tag{position:absolute;top:-14px;left:26px;background:var(--teal);color:var(--ink);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.45em .9em;border-radius:999px}
+.pick h3{font-size:2.1rem;font-weight:800;margin-top:8px}
+.pick .price{font-family:"Playfair Display",serif;font-size:2.8rem;font-weight:800;color:var(--teal-d);line-height:1;margin:10px 0 14px}
+.pick ol{list-style:none;display:grid;gap:10px;margin:16px 0 22px;counter-reset:s}
+.pick li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+.pick li::before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;margin-top:1px}
+.pick .meats{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.pick .meats span{background:var(--teal-l);color:#0F5F5A;border-radius:999px;padding:.2em .7em;font-size:.82rem;font-weight:500}
+
+/* how it works */
+.how{background:var(--cream)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.step .n{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:800;color:var(--teal);line-height:1}
+.step h3{font-size:1.45rem;margin:12px 0 8px}
+.step p{color:var(--ink2)}
+.note{margin-top:22px;background:var(--teal-l);border-radius:14px;padding:16px 20px;color:#0F4E4A;display:flex;gap:12px;align-items:flex-start}
+.note svg{width:22px;height:22px;flex:none;margin-top:2px}
+
+/* builder */
+.builder{background:var(--cream2)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.b-grid{display:grid;grid-template-columns:1fr 380px;gap:26px;align-items:start}
+.b-panel{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.b-step{margin-bottom:24px}
+.b-step:last-child{margin-bottom:0}
+.b-step h3{font-family:Outfit,sans-serif;font-size:1rem;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.b-step h3 .k{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:.78rem}
+.b-step h3 small{font-weight:400;color:var(--muted);font-size:.88rem}
+.cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.cat{border:1.5px solid var(--line);background:var(--cream);border-radius:999px;padding:.42em .95em;font-weight:500;font-size:.9rem;cursor:pointer;color:var(--ink2)}
+.cat[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.opt{text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:.93rem;color:var(--ink)}
+.opt b{font-weight:600}
+.opt span{color:var(--muted);font-size:.86rem;white-space:nowrap}
+.opt[aria-pressed=true]{border-color:var(--teal-d);background:#F0FBFA;box-shadow:inset 0 0 0 1px var(--teal-d)}
+.opt[disabled]{opacity:.4;cursor:not-allowed}
+.counter{font-size:.86rem;color:var(--teal-d);font-weight:600;margin-left:auto}
+.b-add{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.b-add .hint{font-size:.9rem;color:var(--muted)}
+.order{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px;position:sticky;top:96px}
+.order h3{font-size:1.6rem}
+.order .empty{color:#B9B4AC;margin:14px 0;font-size:.95rem}
+.lines{list-style:none;margin:16px 0;display:grid;gap:12px}
+.lines li{display:grid;grid-template-columns:1fr auto auto;gap:4px 10px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.12);font-size:.95rem}
+.lines li .d{grid-column:1/-1;color:#B9B4AC;font-size:.85rem}
+.lines li button{background:none;border:none;color:#B9B4AC;cursor:pointer;font-size:1.1rem;line-height:1;padding:0 2px}
+.lines li button:hover{color:#fff}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:1.15rem;margin:6px 0 4px}
+.order .tax{font-size:.82rem;color:#B9B4AC;margin-bottom:18px}
+.order .btn{width:100%;margin-top:8px}
+.order .script{margin-top:14px;font-size:.84rem;color:#B9B4AC}
+
+/* menu */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.6em 1.15em;font-weight:600;cursor:pointer;color:var(--ink2);font-size:.95rem}
+.tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:var(--ink)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px}
+.item{padding:18px 0;border-bottom:1px dashed var(--line)}
+.item .top{display:flex;align-items:baseline;gap:10px}
+.item h4{font-family:"Playfair Display",serif;font-size:1.25rem;font-weight:700}
+.item .dots{flex:1;border-bottom:2px dotted #D6CAB4;transform:translateY(-5px)}
+.item .pr{font-weight:700;white-space:nowrap}
+.item p{font-size:.93rem;color:var(--ink2);margin-top:4px}
+.item .alt{font-size:.85rem;color:var(--muted);margin-top:4px}
+.item .heart{color:var(--heart)}
+.sides-box{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
+.sbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.sbox h4{font-family:"Playfair Display",serif;font-size:1.3rem;display:flex;justify-content:space-between;align-items:baseline}
+.sbox h4 span{font-family:Outfit,sans-serif;font-weight:700;font-size:1rem}
+.sbox ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.sbox li{background:var(--cream);border-radius:999px;padding:.25em .75em;font-size:.88rem}
+.sbox p{font-size:.86rem;color:var(--muted);margin-top:10px}
+.wings{grid-column:1/-1;background:var(--ink);color:#fff;border-radius:16px;padding:22px 26px;margin-top:14px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.wings b{font-family:"Playfair Display",serif;font-size:1.4rem}
+.wings .fl{display:flex;flex-wrap:wrap;gap:6px}
+.wings .fl span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.2em .7em;font-size:.84rem}
+
+/* photos */
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.ph{aspect-ratio:4/5;border-radius:16px;border:2px dashed #CDBFA6;background:repeating-linear-gradient(135deg,#F6EEDF 0 12px,#F1E6D2 12px 24px);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:var(--ink2)}
+.ph b{font-family:"Playfair Display",serif;font-size:1.25rem;color:var(--ink)}
+.ph span{font-size:.82rem;color:var(--muted)}
+.ph svg{width:30px;height:30px;color:#B9A888;margin-bottom:auto}
+
+/* reviews */
+.reviews{background:#fff}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px;background:var(--cream)}
+.stars{color:var(--gold);letter-spacing:3px}
+.rev blockquote{font-family:"Playfair Display",serif;font-size:1.22rem;line-height:1.38}
+.rev cite{font-style:normal;font-weight:600;margin-top:auto}
+.rev cite span{display:block;font-weight:400;color:var(--muted);font-size:.86rem}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.vcard h3{font-size:1.5rem;margin-bottom:12px}
+.vcard p{color:var(--ink2);margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse;font-size:.96rem}
+.hours td{padding:7px 0;border-bottom:1px solid #F1E9DA}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--teal-d)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:400;font-size:.82rem;color:var(--muted)}
+.hours tr.off td:last-child{color:var(--muted)}
+.vlinks{display:grid;gap:10px}
+.vlinks a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:500;padding:11px 14px;border:1px solid var(--line);border-radius:12px}
+.vlinks a:hover{border-color:var(--teal-d);color:var(--teal-d)}
+.vlinks svg{width:18px;height:18px;flex:none}
+.cater{margin-top:22px;background:var(--teal);border-radius:var(--r);padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.cater b{font-family:"Playfair Display",serif;font-size:1.6rem;font-weight:800}
+.cater p{color:#0E3F3C}
+
+footer{background:var(--ink);color:#B9B4AC;padding:40px 0 110px;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .logo{color:#fff}
+footer .logo .wm small{color:#B9B4AC}
+
+.mbar{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:.92rem;opacity:0;visibility:hidden;pointer-events:none;transition:.25s;z-index:60;max-width:90vw;text-align:center;border:1px solid rgba(255,255,255,.15)}
+.toast.show{opacity:1;visibility:visible}
+
+@media (max-width:1000px){
+  nav.main{display:none}
+  header .btn{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}
+  .steps{grid-template-columns:1fr}
+  .b-grid{grid-template-columns:1fr}
+  .order{position:static}
+  .revs{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr 1fr}
+  .photos{grid-template-columns:repeat(2,1fr)}
+  .sides-box{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .hide-sm{display:none!important}
+  section{padding:60px 0}
+  .wrap{padding:0 18px}
+  .status .meta{display:none}
+  .status .wrap{justify-content:center}
+  header .wrap{height:64px}
+  .logo .mark{width:40px;height:40px}
+  .logo .wm b{font-size:.92rem}
+  header .btn{padding:.6em 1em;font-size:.9rem}
+  .hero-grid{padding-top:40px;padding-bottom:52px;gap:34px}
+  .logo .wm b{letter-spacing:.12em;font-size:.86rem;white-space:nowrap}
+  .logo .wm small{letter-spacing:.24em}
+  .hero-ctas .btn{flex:1}
+  .pick{padding:26px 22px}
+  .items{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr 1fr}
+  .opt{flex-direction:column;gap:2px}
+  .mbar{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(251,246,236,.97);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:.78rem;font-weight:600;border-radius:12px;padding:8px 4px;color:var(--ink)}
+  .mbar a svg{width:20px;height:20px}
+  .mbar a.primary{background:var(--ink);color:#fff;flex-direction:row;gap:8px;font-size:.95rem}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+  <symbol id="i-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 2v9M4.5 2v5a2.5 2.5 0 0 0 5 0V2M7 11v11"/><path d="M17 2c-2 0-3.2 2.4-3.2 5.5S15 12 17 12s3.2-1.4 3.2-4.5S19 2 17 2zM17 12v10"/></symbol>
+</svg>
+
+<div class="status">
+  <div class="wrap">
+    <span class="badge" id="badge"><span class="dot"></span><span id="badge-t">Open</span> <small id="badge-s"></small></span>
+    <div class="meta">
+      <span>Gourmet to-go · pickup only</span>
+      <a href="https://www.google.com/maps/search/?api=1&query=Southern+Crave+4221+Hard+Scrabble+Rd+Columbia+SC+29223" target="_blank" rel="noopener">4221 Hard Scrabble Rd, Ste 3 · Columbia</a>
+      <a href="tel:+18038810085">(803) 881-0085</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Southern Crave home">
+      <span class="mark"><svg><use href="#i-utensils"/></svg></span>
+      <span class="wm"><b>SOUTHERN CRAVE</b><small>GOURMET TO-GO</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#build">Build a plate</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; location</a>
+    </nav>
+    <a class="btn btn-ink" href="tel:+18038810085"><svg><use href="#i-phone"/></svg><span>Call to order</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Soul food · cooked to order · Columbia, SC</span>
+      <h1>You followed your heart. It led you to <em>Southern Crave.</em></h1>
+      <p class="lead">Smoked oxtails, lamb chops, fried flounder, chicken and waffles and loaded spuds, made from scratch on Hard Scrabble Road. Call ahead, then swing by and pick it up.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-teal" href="tel:+18038810085"><svg><use href="#i-phone"/></svg>(803) 881-0085</a>
+        <a class="btn btn-white" href="#menu"><svg><use href="#i-menu"/></svg>See the menu</a>
+      </div>
+      <div class="facts">
+        <span class="fact"><b>Pickup only</b> · no dining room</span>
+        <span class="fact">Plates from <b>$15.99</b></span>
+        <span class="fact">Kids plates <b>$7.99</b></span>
+        <span class="fact"><b>Catering</b> available</span>
+      </div>
+    </div>
+    <aside class="pick">
+      <span class="tag">♥ Customers' #1 pick</span>
+      <h3>Big Crave Platter</h3>
+      <div class="price">$34.99</div>
+      <ol>
+        <li><div>Choose <b>2 meats</b><div class="meats"><span>Oxtails</span><span>Brisket</span><span>Chicken</span><span>Flounder</span><span>Shrimp</span></div></div></li>
+        <li><div>Choose <b>3 sides</b>, from mac &amp; cheese to candied yams</div></li>
+        <li><div>Comes with a <b>corn muffin</b></div></li>
+      </ol>
+      <a class="btn btn-ink" href="#build" data-preset="big">Build your platter</a>
+    </aside>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2>Fresh, hot and ready for pickup</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Pick your plate</h3><p>Browse the menu or build your plate below. You'll see the price before you call.</p></div>
+      <div class="step"><div class="n">2</div><h3>Call it in</h3><p>Call <a href="tel:+18038810085"><b>(803) 881-0085</b></a> and read off your order. Everything is cooked to order, so calling ahead saves you the wait.</p></div>
+      <div class="step"><div class="n">3</div><h3>Grab it and go</h3><p>Pick up at 4221 Hard Scrabble Rd, Suite 3. We're a to-go kitchen, with no dining room.</p></div>
+    </div>
+    <div class="note"><svg><use href="#i-info"/></svg><span>Ordering for a group, an office or an event? Call our catering line at <a href="tel:+18034634380"><b>(803) 463-4380</b></a>.</span></div>
+  </div>
+</section>
+
+<section class="builder" id="build">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Build a plate</span>
+        <h2>Know your order before you call</h2>
+      </div>
+      <p class="lead">Pick an entrée and your sides, add a drink or dessert, and we'll total it up. Then tap to call and read it off.</p>
+    </div>
+    <div class="b-grid">
+      <div class="b-panel">
+        <div class="b-step">
+          <h3><span class="k">1</span> Pick an entrée</h3>
+          <div class="cats" id="cats"></div>
+          <div class="opts" id="entrees"></div>
+        </div>
+        <div class="b-step" id="meat-step" hidden>
+          <h3><span class="k">★</span> Choose 2 meats <span class="counter" id="meat-count"></span></h3>
+          <div class="opts" id="meats"></div>
+        </div>
+        <div class="b-step" id="side-step" hidden>
+          <h3><span class="k">2</span> <span id="side-title">Choose your sides</span> <span class="counter" id="side-count"></span></h3>
+          <div class="opts" id="sides"></div>
+        </div>
+        <div class="b-step">
+          <h3><span class="k" id="extra-k">2</span> Anything else? <small>optional</small></h3>
+          <div class="opts" id="extras"></div>
+        </div>
+        <div class="b-add">
+          <button class="btn btn-teal" id="add" type="button">Add to my order</button>
+          <span class="hint" id="add-hint">Pick an entrée to start.</span>
+        </div>
+      </div>
+      <aside class="order" aria-live="polite">
+        <h3>My order</h3>
+        <p class="empty" id="empty">Nothing yet. Build a plate and it shows up here.</p>
+        <ul class="lines" id="lines"></ul>
+        <div id="totals" hidden>
+          <div class="total"><span>Total</span><span id="total">$0.00</span></div>
+          <p class="tax">Before tax. Prices from our printed menu, so we'll confirm when you call.</p>
+        </div>
+        <a class="btn btn-teal" href="tel:+18038810085"><svg><use href="#i-phone"/></svg>Call (803) 881-0085 to order</a>
+        <button class="btn btn-white" id="copy" type="button">Copy my order</button>
+        <p class="script">Tip: copy your order and keep it open while you call.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">The menu</span>
+        <h2>Every crave, every price</h2>
+      </div>
+      <p class="lead"><span class="heart">♥</span> marks a customer favorite. Want just the meat? Many plates come "only" for less.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="items" id="items" role="tabpanel"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Food photos</span>
+    <h2>Your plates, front and center</h2>
+    <p class="lead" style="margin-top:10px">This is where photos of Southern Crave's own dishes would go, taken in good light and sized for phones.</p>
+    <div class="photos">
+      <div class="ph"><svg><use href="#i-cam"/></svg><b>Big Crave Platter</b><span>Photo of your own dish</span></div>
+      <div class="ph"><svg><use href="#i-cam"/></svg><b>Smoked Oxtails</b><span>Photo of your own dish</span></div>
+      <div class="ph"><svg><use href="#i-cam"/></svg><b>Chicken &amp; Waffles</b><span>Photo of your own dish</span></div>
+      <div class="ph"><svg><use href="#i-cam"/></svg><b>Lamb Chops Dinner</b><span>Photo of your own dish</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2>“Worth the drive”</h2>
+      </div>
+    </div>
+    <div class="revs">
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“We all had lamb chops… seasoned to perfection and tender. The sides were so delicious… So we decided to go back on Sunday.”</blockquote>
+        <cite>Lisa B.<span>Visiting for a graduation</span></cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“This food was 100 out of 10. I found them on TikTok. It didn't disappoint… I will definitely drive 25 minutes again. They are priced very reasonable.”</blockquote>
+        <cite>Tamicka G.<span>Ordered oxtail fries and a seafood spud</span></cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars">★★★★★</div>
+        <blockquote>“It reminded me of the soul food places in my hometown… I would definitely recommend this place to anyone that enjoys old school soul food from a scratch kitchen.”</blockquote>
+        <cite>Shaun W.<span>Visiting from Charlotte</span></cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2>Come pick up your crave</h2>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard">
+        <h3>Hours</h3>
+        <table class="hours" id="hours"></table>
+      </div>
+      <div class="vcard">
+        <h3>Pickup</h3>
+        <p>4221 Hard Scrabble Rd, Suite 3<br>Columbia, SC 29223</p>
+        <div class="vlinks">
+          <a href="https://www.google.com/maps/search/?api=1&query=Southern+Crave+4221+Hard+Scrabble+Rd+Columbia+SC+29223" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Get directions</a>
+          <a href="tel:+18038810085"><svg><use href="#i-phone"/></svg>Orders: (803) 881-0085</a>
+          <a href="tel:+18034634380"><svg><use href="#i-phone"/></svg>Catering: (803) 463-4380</a>
+        </div>
+      </div>
+      <div class="vcard">
+        <h3>Follow the crave</h3>
+        <p>See what's cooking on Instagram.</p>
+        <div class="vlinks">
+          <a href="https://www.instagram.com/southerncrave_/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@southerncrave_</a>
+          <a href="#build"><svg><use href="#i-menu"/></svg>Build a plate</a>
+        </div>
+      </div>
+    </div>
+    <div class="cater">
+      <div><b>Feeding a crowd?</b><p>Call the catering line to plan your event.</p></div>
+      <a class="btn btn-ink" href="tel:+18034634380"><svg><use href="#i-phone"/></svg>(803) 463-4380</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark"><svg><use href="#i-utensils"/></svg></span><span class="wm"><b>SOUTHERN CRAVE</b><small>GOURMET TO-GO</small></span></a>
+    <span>4221 Hard Scrabble Rd, Ste 3, Columbia, SC 29223 · (803) 881-0085</span>
+    <span>© <span id="yr">2026</span> Southern Crave</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a class="primary" href="tel:+18038810085"><svg><use href="#i-phone"/></svg>Call to order</a>
+  <a href="#menu"><svg><use href="#i-menu"/></svg>Menu</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Southern+Crave+4221+Hard+Scrabble+Rd+Columbia+SC+29223" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Directions</a>
+</nav>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const money=n=>'$'+n.toFixed(2);
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2600);}
+
+/* ---------- hours (from a menu directory listing; confirm) ---------- */
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const HOURS={0:[11,20],1:null,2:[11,20],3:[11,20],4:[11,20],5:[11,20],6:[11,20]};
+const fmt=h=>{const H=Math.floor(h),m=Math.round((h-H)*60);return (((H+11)%12)+1)+(m?':'+String(m).padStart(2,'0'):'')+(H>=12?'pm':'am')};
+function nowNY(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h:(+g('hour')%24)+(+g('minute'))/60}}
+function renderStatus(){
+  const {d,h}=nowNY(),t=HOURS[d],b=$('#badge');
+  if(t&&h>=t[0]&&h<t[1]){b.classList.remove('closed');$('#badge-t').textContent='Open now';$('#badge-s').textContent='· kitchen open until '+fmt(t[1]);}
+  else{b.classList.add('closed');$('#badge-t').textContent='Closed now';
+    let nd=d,first=true;for(let i=0;i<8;i++){const hh=HOURS[nd];if(hh&&(!first||h<hh[0]))break;nd=(nd+1)%7;first=false;}
+    $('#badge-s').textContent='· opens '+(nd===d?'today':nd===(d+1)%7?'tomorrow':DAYS[nd])+' at '+fmt(HOURS[nd][0]);}
+  const tb=$('#hours');tb.innerHTML='';
+  [1,2,3,4,5,6,0].forEach(i=>{const tr=document.createElement('tr');tr.className=(i===d?'today ':'')+(HOURS[i]?'':'off');tr.innerHTML=`<td>${DAYS[i]}</td><td>${HOURS[i]?fmt(HOURS[i][0])+' – '+fmt(HOURS[i][1]):'Closed'}</td>`;tb.appendChild(tr)});
+}
+renderStatus();setInterval(renderStatus,60000);
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- menu data (from Southern Crave's printed menu) ---------- */
+const SIDES=['Mac & Cheese','Collard Greens','Rice & Gravy','Black Eye Peas','White Rice','Candied Yams','Potato Salad','Fried Okra','French Fries','Grits'];
+const PREMIUM=['Sweet Cajun Corn','Seafood Mac & Cheese'];
+const MEATS=['Oxtails','Brisket','Chicken','Flounder','Shrimp'];
+// [id, name, price, sides, desc, alt, fav, cat]
+const ENTREES=[
+ ['big','Big Crave Platter',34.99,3,'Choice of 2 meats (oxtails, brisket, chicken, flounder or shrimp), 3 sides and 1 corn muffin.','',1,'country'],
+ ['oxtail','Southern Smoked Oxtails',24.99,2,'With a choice of 2 sides.','Oxtails only $15.99',1,'country'],
+ ['brisket','Southern Smoked Brisket',24.99,2,'With a choice of 2 sides.','Brisket only $15.99',0,'country'],
+ ['lamb','Lamb Chops Dinner',32.99,2,'With a choice of 2 sides.','Lamb chops only $23.99',0,'country'],
+ ['chicken','Country Fried Chicken',15.99,2,'8 pieces of chicken (drumettes) with a choice of 2 sides.','Add a wing sauce $0.99',0,'country'],
+ ['oxgc','Oxtail Grilled Cheese',15.99,1,'With a choice of 1 side.','',0,'country'],
+ ['brgc','Brisket Grilled Cheese',15.99,1,'With a choice of 1 side.','',0,'country'],
+ ['sfcrave','Seafood Crave',21.99,2,'2 pieces of flounder and 8 pieces of shrimp with a choice of 2 sides.','',0,'seafood'],
+ ['flounder','Flounder Platter',17.99,2,'2 pieces of flounder with a choice of 2 sides.','Flounder only $7.99',0,'seafood'],
+ ['shrimp','Shrimp Platter',17.99,2,'10 pieces of shrimp with a choice of 2 sides.','Shrimp only $7.99',0,'seafood'],
+ ['salmon','Grilled Salmon',21.99,2,'With a choice of 2 sides.','',0,'seafood'],
+ ['fgrits','Flounder & Grits',17.99,0,'2 pieces of Southern fried flounder over grits.','',0,'seafood'],
+ ['sgrits','Shrimp & Grits',15.99,0,'Shrimp, turkey sausage and peppers over grits.','',0,'seafood'],
+ ['salgrits','Salmon & Grits',18.99,0,'A 10 oz piece of salmon over grits.','',0,'seafood'],
+ ['stir','Salmon Stir Fry',21.99,0,'A 10 oz piece of salmon grilled with peppers and a signature glaze over rice.','',0,'seafood'],
+ ['sfspud','Seafood Spud',14.99,0,'Loaded baked potato stuffed with crab, shrimp and lobster, topped with our homemade alfredo sauce.','',0,'potato'],
+ ['chspud','Grilled Chicken Spud',14.99,0,'Loaded baked potato stuffed with grilled chicken, peppers and onions, topped with cheddar.','',0,'potato'],
+ ['oxspud','Oxtail Spud',14.99,0,'Loaded baked potato stuffed with oxtails, peppers, onions and cheddar, topped with gravy.','',0,'potato'],
+ ['brspud','Brisket Spud',14.99,0,'Loaded baked potato stuffed with brisket, peppers, onions and cheddar, topped with gravy.','',0,'potato'],
+ ['cw','Chicken & Waffle',15.99,0,'4 golden vanilla bean mini waffles and 5 pieces of chicken.','Add a topping $1.99',1,'waffle'],
+ ['mini','4 Mini Vanilla Bean Waffles',5.99,0,'Golden Belgian waffles.','Add a topping $1.99',0,'waffle'],
+ ['w6','SC Signature Wings (6)',6.99,0,'Mild, hot, lemon pepper, honey hot, teriyaki, Carolina gold or Thai chili.','All flats +$2.99',0,'wings'],
+ ['w12','SC Signature Wings (12)',12.99,0,'Mild, hot, lemon pepper, honey hot, teriyaki, Carolina gold or Thai chili.','All flats +$2.99',0,'wings'],
+ ['jrch','Jr. Country Fried Chicken',7.99,1,'4 pieces of cut wings with a choice of 1 side.','',0,'kids'],
+ ['jrcw','Jr. Chicken & Waffles',7.99,0,'2 golden vanilla bean waffles and 4 pieces of cut wings.','Add a topping $0.99',0,'kids'],
+ ['jrsf','Jr. Seafood',7.99,1,'1 piece of flounder or 6 pieces of shrimp with a choice of 1 side.','',0,'kids']
+];
+const CATS=[['country','Country Crave'],['seafood','Seafood Crave'],['potato','Potato Crave'],['waffle','Waffle Crave'],['wings','Wings'],['kids','Kids Crave']];
+const EXTRAS=[['muffin','Corn muffin',1.99],['side','Extra side',4.99],['bmac','Brisket Mac & Cheese',9.99],['drink','Bottled drink',2.99],['dessert','Dessert of the day',4.99]];
+const SAUCE=['sauce','Add a wing sauce',0.99], TOP=['top','Add a waffle topping',1.99], FLATS=['flats','Make them all flats',2.99];
+
+/* ---------- builder ---------- */
+let cat='country', sel=null, sides=[], meats=[], extras=new Set(), order=[];
+function entree(id){return ENTREES.find(e=>e[0]===id)}
+function renderCats(){
+  const el=$('#cats');el.innerHTML='';
+  CATS.forEach(([id,t])=>{const b=document.createElement('button');b.type='button';b.className='cat';b.textContent=t;b.setAttribute('aria-pressed',id===cat);b.onclick=()=>{cat=id;renderCats();renderEntrees()};el.appendChild(b)});
+}
+function renderEntrees(){
+  const el=$('#entrees');el.innerHTML='';
+  ENTREES.filter(e=>e[7]===cat).forEach(e=>{const b=document.createElement('button');b.type='button';b.className='opt';b.setAttribute('aria-pressed',sel===e[0]);b.innerHTML=`<b>${e[1]}${e[6]?' <span class="heart">♥</span>':''}</b><span>${money(e[2])}</span>`;b.onclick=()=>pick(e[0]);el.appendChild(b)});
+}
+function pick(id){sel=id;sides=[];meats=[];extras=new Set();renderEntrees();renderSteps();}
+function chips(container,list,chosen,max,price){
+  const el=$(container);el.innerHTML='';
+  list.forEach(n=>{const on=chosen.includes(n);const b=document.createElement('button');b.type='button';b.className='opt';b.setAttribute('aria-pressed',on);b.disabled=!on&&chosen.length>=max;b.innerHTML=`<b>${n}</b>${price&&price(n)?`<span>${price(n)}</span>`:''}`;
+    b.onclick=()=>{const i=chosen.indexOf(n);if(i>=0)chosen.splice(i,1);else if(chosen.length<max)chosen.push(n);renderSteps();};el.appendChild(b)});
+}
+function extrasFor(e){
+  const x=[...EXTRAS];
+  if(!e)return x;
+  if(e[0]==='chicken')x.unshift(SAUCE);
+  if(['cw','mini','jrcw'].includes(e[0]))x.unshift(e[0]==='jrcw'?['top','Add a waffle topping',0.99]:TOP);
+  if(['w6','w12'].includes(e[0]))x.unshift(FLATS);
+  return x;
+}
+function renderSteps(){
+  const e=sel&&entree(sel);
+  $('#meat-step').hidden=!(e&&e[0]==='big');
+  if(e&&e[0]==='big'){chips('#meats',MEATS,meats,2);$('#meat-count').textContent=meats.length+' of 2';}
+  const n=e?e[3]:0;
+  $('#side-step').hidden=!n;
+  if(n){$('#side-title').textContent=`Choose ${n} side${n>1?'s':''}`;chips('#sides',[...SIDES,...PREMIUM],sides,n,s=>PREMIUM.includes(s)?'+$1.99':'');$('#side-count').textContent=sides.length+' of '+n;}
+  $('#extra-k').textContent=n?'3':'2';
+  const ex=$('#extras');ex.innerHTML='';
+  extrasFor(e).forEach(([id,t,p])=>{const b=document.createElement('button');b.type='button';b.className='opt';b.setAttribute('aria-pressed',extras.has(id));b.innerHTML=`<b>${t}</b><span>+${money(p)}</span>`;b.onclick=()=>{extras.has(id)?extras.delete(id):extras.add(id);renderSteps()};ex.appendChild(b)});
+  const hint=$('#add-hint');
+  if(!e)hint.textContent='Pick an entrée to start.';
+  else if(e[0]==='big'&&meats.length<2)hint.textContent=`Choose ${2-meats.length} more meat${2-meats.length>1?'s':''}.`;
+  else if(sides.length<n)hint.textContent=`Choose ${n-sides.length} more side${n-sides.length>1?'s':''}.`;
+  else hint.textContent=money(plateTotal())+' for this plate.';
+  $('#add').disabled=!ready();
+  $('#add').style.opacity=ready()?1:.5;
+}
+function ready(){const e=sel&&entree(sel);return !!e&&sides.length===e[3]&&(e[0]!=='big'||meats.length===2)}
+function plateTotal(){const e=entree(sel);let t=e[2]+sides.filter(s=>PREMIUM.includes(s)).length*1.99;extrasFor(e).forEach(([id,,p])=>{if(extras.has(id))t+=p});return t}
+$('#add').onclick=()=>{
+  if(!ready())return;
+  const e=entree(sel),ex=extrasFor(e).filter(([id])=>extras.has(id)).map(x=>x[1]);
+  const parts=[];if(meats.length)parts.push('Meats: '+meats.join(' + '));if(sides.length)parts.push('Sides: '+sides.join(', '));if(ex.length)parts.push(ex.join(', '));
+  order.push({n:e[1],d:parts.join(' · '),p:plateTotal()});
+  renderOrder();toast(e[1]+' added to your order');pick(null);
+};
+function renderOrder(){
+  const ul=$('#lines');ul.innerHTML='';
+  order.forEach((o,i)=>{const li=document.createElement('li');li.innerHTML=`<span>${o.n}</span><b>${money(o.p)}</b><button type="button" aria-label="Remove ${o.n}">×</button>${o.d?`<span class="d">${o.d}</span>`:''}`;li.querySelector('button').onclick=()=>{order.splice(i,1);renderOrder()};ul.appendChild(li)});
+  $('#empty').hidden=order.length>0;$('#totals').hidden=!order.length;
+  $('#total').textContent=money(order.reduce((a,o)=>a+o.p,0));
+}
+$('#copy').onclick=()=>{
+  if(!order.length){toast('Add a plate first.');return}
+  const txt='My Southern Crave order:\n'+order.map((o,i)=>`${i+1}. ${o.n} (${money(o.p)})${o.d?'\n   '+o.d:''}`).join('\n')+`\nTotal before tax: ${money(order.reduce((a,o)=>a+o.p,0))}`;
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Order copied. Now call (803) 881-0085.'),()=>toast('Couldn\'t copy here, but your order is listed above.'));
+};
+$$('[data-preset=big]').forEach(a=>a.addEventListener('click',()=>{cat='country';renderCats();pick('big')}));
+renderCats();renderEntrees();renderSteps();renderOrder();
+
+/* ---------- menu tabs ---------- */
+const TABS=[...CATS,['sides','Sides & sweets']];
+let tab='country';
+TABS.forEach(([id,t])=>{const b=document.createElement('button');b.type='button';b.className='tab';b.role='tab';b.dataset.id=id;b.textContent=t;b.onclick=()=>{tab=id;renderMenu()};$('#tabs').appendChild(b)});
+function renderMenu(){
+  $$('#tabs .tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===tab));
+  const el=$('#items');el.innerHTML='';
+  if(tab==='sides'){
+    el.innerHTML=`<div class="sides-box">
+      <div class="sbox"><h4>Tasty sides <span>$4.99</span></h4><ul>${SIDES.map(s=>`<li>${s}</li>`).join('')}</ul><p>Corn muffin $1.99</p></div>
+      <div class="sbox"><h4>Premium sides <span>$5.99</span></h4><ul>${PREMIUM.map(s=>`<li>${s}</li>`).join('')}</ul><p>As a plate side: +$1.99</p></div>
+      <div class="sbox"><h4>Sweet craves <span>$4.99</span></h4><ul><li>Dessert of the day</li></ul><p>Ask about today's dessert specials. Brisket Mac &amp; Cheese $9.99 · Bottled drinks $2.99</p></div>
+    </div>`;return;
+  }
+  ENTREES.filter(e=>e[7]===tab).forEach(e=>{const d=document.createElement('div');d.className='item';d.innerHTML=`<div class="top"><h4>${e[1]}${e[6]?' <span class="heart">♥</span>':''}</h4><span class="dots"></span><span class="pr">${money(e[2])}</span></div><p>${e[4]}</p>${e[5]?`<div class="alt">${e[5]}</div>`:''}`;el.appendChild(d)});
+  if(tab==='wings')el.insertAdjacentHTML('beforeend',`<div class="wings"><div><b>Pick your flavor</b></div><div class="fl">${['Mild','Hot','Lemon pepper','Honey hot','Teriyaki','Carolina gold','Thai chili'].map(f=>`<span>${f}</span>`).join('')}</div></div>`);
+  if(tab==='waffle')el.insertAdjacentHTML('beforeend',`<div class="wings"><div><b>Waffle toppings</b> <span style="opacity:.8">+$1.99</span></div><div class="fl">${['Apple cobbler','Cinnamon sugar','Fruity Pebbles','Oreo','Birthday cake'].map(f=>`<span>${f}</span>`).join('')}</div></div>`);
+}
+renderMenu();
+</script>
+</body>
+</html>
